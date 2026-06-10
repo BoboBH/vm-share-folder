@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Test-Connection -ComputerName 192.168.0.122 -Count 2 -Quiet)",
+      "PowerShell(python --version 2>&1)",
+      "PowerShell(python -c \"import paramiko; print\\('paramiko version:', paramiko.__version__\\)\")",
+      "PowerShell(& \"d:\\\\python312\\\\python.exe\" --version)",
+      "PowerShell(& \"d:\\\\python312\\\\python.exe\" -c \"import paramiko; print\\('paramiko OK'\\)\")"
+    ]
+  }
+}

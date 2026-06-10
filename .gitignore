@@ -1,0 +1,13 @@
+# 敏感文件和目录
+memory/
+
+# 临时文件
+*.tmp
+*.log
+
+# 二进制文件
+mount.nfs
+showmount
+
+# 测试文件
+test_*.py
